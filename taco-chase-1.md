@@ -122,6 +122,6 @@ taco.setPosition(randint(10, 150), randint(10, 110))
 **Nice work, recruit.** Your hero moves, stays on screen, and there's a taco to chase.
 
 But notice — *nothing happens* when you touch the taco yet. Your game can't make
-**decisions**. That's next week, down in the Logic Mines.
+**decisions**. That comes in World 2, down in the Logic Mines.
 
 Now switch to your **Logbook** and log this build.
