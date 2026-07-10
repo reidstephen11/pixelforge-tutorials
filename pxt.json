@@ -1,0 +1,17 @@
+{
+    "name": "pixelforge-tutorials",
+    "description": "MakeCode Arcade guided-build tutorials for Year 7 Game Development (Pixelforge Studios) - Meridan State College",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "first-sprite.md",
+        "taco-chase-1.md",
+        "taco-chase-2.md",
+        "taco-chase-3.md"
+    ],
+    "preferredEditor": "blocksprj"
+}
